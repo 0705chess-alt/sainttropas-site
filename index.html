@@ -1961,7 +1961,7 @@ body{background:radial-gradient(ellipse at 12% 0%,rgba(201,163,107,.09),transpar
   function reviewPieceUrl(piece){const prefs=getDisplayPrefs();return 'https://lichess1.org/assets/piece/'+encodeURIComponent(prefs.pieceSet)+'/'+piece.color+piece.type.toUpperCase()+'.svg';}
   // Stockfish.js 19.0.1 Lite single-threaded build.
   // Keep the matching JS and WASM files together in the assets folder.
-  const STOCKFISH_WORKER_PATH = "./assets/stockfish-19-lite-single.js";
+  const STOCKFISH_WORKER_PATH = "./assets/stockfish/stockfish-19-lite-single.js";
   const REVIEW_PIECES = {wp:"♙",wn:"♘",wb:"♗",wr:"♖",wq:"♕",wk:"♔",bp:"♟",bn:"♞",bb:"♝",br:"♜",bq:"♛",bk:"♚"};
   function featureStatus(id, text, kind){ const el=$(id); if(!el)return; el.textContent=text||""; el.className="feature-status"+(kind?" "+kind:""); }
   function safeDateTime(value){ if(!value)return ""; const d=new Date(value); return Number.isNaN(d.getTime())?"":d.toLocaleString(undefined,{year:"numeric",month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}); }
